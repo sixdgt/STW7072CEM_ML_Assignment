@@ -1,0 +1,11 @@
+Feature,Importance
+Crop_Code_encoded,0.3879201557093379
+Annual_Temp_2m_mean_lag1,0.17784273796100883
+Annual_Temp_2m_mean,0.16236462790646955
+Annual_Precip_sum_lag1,0.07562817288414796
+Annual_Precip_sum_anomaly,0.04719970744510795
+Annual_RH_2m_mean,0.04644308289205596
+Annual_WindSpeed_10m_mean,0.042742869351980683
+Annual_Temp_2m_mean_anomaly,0.03463727112547478
+Year,0.022412386718189455
+Climate_Cluster_encoded,0.0028089880062269774

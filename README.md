@@ -61,7 +61,12 @@ This project focuses on analyzing and predicting rainfall trends using historica
 
 ## Contact
 **Sandesh Tamang**  
-- LinkedIn: [(add your link)](https://www.linkedin.com/in/codesandesh/)
+# Follow me on:
+- **Facebook:** [CodeSandes](https://www.facebook.com/codesandes)
+- **Instagram:** [@codesandes](https://www.instagram.com/codesandes/)
+- **LinkedIn:** [tmgsandesh](https://www.linkedin.com/in/tmgsandesh/)
+- **YouTube:** [CodeSandesh](https://www.youtube.com/@codesandesh)
+- **TikTok:** [@codesandesh](https://www.tiktok.com/codesandesh/)
 
 ---
 
